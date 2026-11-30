@@ -8,5 +8,6 @@ Hands-on Identity & Access Management labs using **Okta** and **Microsoft Entra 
 | 03 | [App Integration & SAML SSO](lab-03-app-integration-sso/) | Zoom app onboarding, SAML SSO configuration, user/group assignment, SCIM provisioning concepts |
 | 04 | [SSO with SAML & OpenID Connect](lab-04-sso-saml-oidc/) | Custom SAML apps in Okta and Entra ID, OIDC app setup, attribute/claims mapping, SSO troubleshooting |
 | 05 | [MFA Configuration in Okta](lab-05-mfa-okta/) | Okta authenticators, enrollment policy, authentication policy requiring MFA, user enrollment, System Log validation |
+| 06 | [JML Automation + RBAC + ABAC](lab-06-jml-rbac-abac/) | Joiner-Mover-Leaver lifecycle, RBAC vs. ABAC, Entra ID dynamic groups, Okta group rules, base vs. additional access |
 
 *All identities used in these labs are fictitious test accounts.*
