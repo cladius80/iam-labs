@@ -9,5 +9,6 @@ Hands-on Identity & Access Management labs using **Okta** and **Microsoft Entra 
 | 04 | [SSO with SAML & OpenID Connect](lab-04-sso-saml-oidc/) | Custom SAML apps in Okta and Entra ID, OIDC app setup, attribute/claims mapping, SSO troubleshooting |
 | 05 | [MFA Configuration in Okta](lab-05-mfa-okta/) | Okta authenticators, enrollment policy, authentication policy requiring MFA, user enrollment, System Log validation |
 | 06 | [JML Automation + RBAC + ABAC](lab-06-jml-rbac-abac/) | Joiner-Mover-Leaver lifecycle, RBAC vs. ABAC, Entra ID dynamic groups, Okta group rules, base vs. additional access |
+| 07 | [Conditional Access Policies](lab-07-conditional-access/) | Entra ID Conditional Access, trusted named locations, MFA for external access, blocking legacy auth, admin protection, What If testing |
 
 *All identities used in these labs are fictitious test accounts.*
