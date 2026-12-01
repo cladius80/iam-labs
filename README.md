@@ -10,5 +10,6 @@ Hands-on Identity & Access Management labs using **Okta** and **Microsoft Entra 
 | 05 | [MFA Configuration in Okta](lab-05-mfa-okta/) | Okta authenticators, enrollment policy, authentication policy requiring MFA, user enrollment, System Log validation |
 | 06 | [JML Automation + RBAC + ABAC](lab-06-jml-rbac-abac/) | Joiner-Mover-Leaver lifecycle, RBAC vs. ABAC, Entra ID dynamic groups, Okta group rules, base vs. additional access |
 | 07 | [Conditional Access Policies](lab-07-conditional-access/) | Entra ID Conditional Access, trusted named locations, MFA for external access, blocking legacy auth, admin protection, What If testing |
+| 08 | [Access Requests & Approvals](lab-08-access-requests-approvals/) | Okta app access requests, Entra ID access packages with manager approval, access reviews, least privilege, governance lifecycle |
 
 *All identities used in these labs are fictitious test accounts.*
