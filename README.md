@@ -11,5 +11,6 @@ Hands-on Identity & Access Management labs using **Okta** and **Microsoft Entra 
 | 06 | [JML Automation + RBAC + ABAC](lab-06-jml-rbac-abac/) | Joiner-Mover-Leaver lifecycle, RBAC vs. ABAC, Entra ID dynamic groups, Okta group rules, base vs. additional access |
 | 07 | [Conditional Access Policies](lab-07-conditional-access/) | Entra ID Conditional Access, trusted named locations, MFA for external access, blocking legacy auth, admin protection, What If testing |
 | 08 | [Access Requests & Approvals](lab-08-access-requests-approvals/) | Okta app access requests, Entra ID access packages with manager approval, access reviews, least privilege, governance lifecycle |
+| 09 | [Full IAM Scenario Capstone](lab-09-iam-capstone/) | End-to-end user lifecycle in Entra ID: create user, group memberships, secure password reset, block sign-in (leaver), sign-in log review |
 
 *All identities used in these labs are fictitious test accounts.*
