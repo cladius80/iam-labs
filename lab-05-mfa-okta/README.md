@@ -67,7 +67,7 @@ Enable Factors  →  Create Enrollment Policy  →  Create Sign-On Policy  →  
 
 > 💡 **Best practice:** Enable more than one authenticator type so users have a backup. If someone loses their phone, they can still use a security key.
 
-> 📸 *Screenshot: `screenshots/01-authenticators.png`*
+![Add Authenticator page in the Okta Admin Console](screenshots/01-authenticators.png)
 
 ---
 
@@ -92,7 +92,7 @@ Enrollment policies control **which** factors users must or may enroll.
 
 **Configuration:** Set **Okta Verify** or **Security Key** to *Required* and the others to *Optional*, then clicked **Create Policy**.
 
-> 📸 *Screenshot: `screenshots/02-enrollment-policy.png`*
+![All Users MFA Policy assigned to Everyone](screenshots/02-enrollment-policy.png)
 
 ---
 
@@ -121,7 +121,7 @@ Sign-on (authentication) policies control **when** MFA is required, such as ever
 
 > ℹ️ **Policy priority:** Okta checks policies in order, and the first matching policy applies. More specific policies should be placed higher.
 
-> 📸 *Screenshot: `screenshots/03-authentication-policy-rule.png`*
+![Always require MFA authentication policy rule](screenshots/03-authentication-policy-rule.png)
 
 ---
 
@@ -147,7 +147,7 @@ What an end user sees the first time MFA is required:
 
 **Admin view:** `Directory → People → [User] → More Actions → View all factors`
 
-> 📸 *Screenshot: `screenshots/04-user-enrollment.png`*
+![Sign-in prompt showing the user's enrolled Okta Verify methods](screenshots/04-user-enrollment.png)
 
 ---
 
@@ -170,7 +170,9 @@ What an end user sees the first time MFA is required:
   - Success or failure
   - IP address and location
 
-> 📸 *Screenshots: `screenshots/05-mfa-challenge.png`, `screenshots/06-system-log-mfa-event.png`*
+![Okta Verify code challenge at sign-in](screenshots/05-mfa-challenge.png)
+
+![MFA SUCCESS events in the Okta System Log](screenshots/06-system-log-mfa-event.png)
 
 ---
 
